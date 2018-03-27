@@ -97,8 +97,6 @@
 
 ### Security Plan
 
-#### Security Plan
-
 ## Testing
 
 ### Methods
