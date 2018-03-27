@@ -52,6 +52,8 @@ Our application will be designed using declarative, compo sable pieces called Co
 
 #### Component Structure and Primary Methods
 
+![](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/Front-End%20Design.png)
+
 ## Back-End
 
 ### Infrastructure
