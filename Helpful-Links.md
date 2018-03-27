@@ -1,12 +1,12 @@
-### Cheat sheets, helpful guides, basic how-to's, and some other Cool Stuff
+## Cheat sheets, helpful guides, basic how-to's, and some other Cool Stuff
 
-##### Documentation
+### Documentation
 
 [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
 [Sphinx tutorial](http://www.sphinx-doc.org/en/stable/tutorial.html#autodoc)
 
-##### Front-End
+### Front-End
 
 [Testing for JS](https://jasmine.github.io/tutorials/your_first_suite)
 
@@ -14,7 +14,7 @@
 
 [Cool React stuff](https://github.com/enaqx/awesome-react)
 
-##### Back-End
+### Back-End
 
 [Python unittest](https://docs.python.org/3/library/unittest.html#basic-example)
 
@@ -22,7 +22,7 @@
 
 [Docstring standard for python](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/)
 
-##### Github
+### Github
 
 [Github cheat sheet](https://www.git-tower.com/blog/content/posts/54-git-cheat-sheet/git-cheat-sheet-large01.png)
 
