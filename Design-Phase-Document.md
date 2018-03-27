@@ -59,6 +59,10 @@ Our application will be designed using declarative, compo sable pieces called Co
 
 ### Infrastructure
 
+#### Server
+
+We will be using two CentOS 7 servers with private networking. The app server will run the Node.js runtime, the application, and PM2, which is a process manager, and the web server will run Nginx which will work as a reverse proxy to the application. This server is also how users will access the application.
+
 ### Databases
 
 #### Frameworks
