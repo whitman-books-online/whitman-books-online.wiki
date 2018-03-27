@@ -8,4 +8,6 @@
 
 [[Analysis Phase Document]]
 
+[[Ethical Concerns]]
+
 [[Design Phase Document]]
