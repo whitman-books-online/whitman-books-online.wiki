@@ -87,13 +87,13 @@
 
 ## Map of Requirements to Implementation
 
-#### User Account
+### User Account
 
-#### List a Book for Sale
+### List a Book for Sale
 
-#### Search for Books 
+### Search for Books 
 
-#### Reserve a Book
+### Reserve a Book
 
 ### Security Plan
 
