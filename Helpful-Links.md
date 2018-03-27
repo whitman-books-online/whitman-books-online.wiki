@@ -1,4 +1,4 @@
-## Cheat sheets, helpful guides, basic how-to's, and some other Cool Stuff
+## Cheat sheets, helpful guides, basic how-to's, and other Stuff
 
 ### Documentation
 
