@@ -73,10 +73,12 @@ Our application will be designed using declarative, compo sable pieces called Co
 * Books - User inputted information, collected while creating a listing.
 
 ### Search Algorithms and Implementation
-
+Ideally the application will suggest the book titles as the user is inputting them. When the user is typing in the name of the book, it should recommend based on popularity as long as there is a book with an exact matching name starting with what the user has currently typed. As soon as no books are found, fuzzy matching is used to select the book with the highest probable match.  
 #### Fuzzy Search for Lookups
-
+* Damerau-Levenshtein Distance (DLD) - This algorithm quantifies how closely two words are related. By running this on the input and through our database we can find the most probable entry the user meant to type. We will be using an optimized version of the algorithm which seeks to align similar characters rather than test all possibilities. 
+* Metaphone - This is a sql native library which is used to quickly find common misspellings of words. This can be used in tandem with other spell-checking methods.
 #### Extending in C
+Subprocess is likely the easiest way to spawn C processes from python. Depending on how DLD works in the SQL scripts it may not be necessary, or less efficient though. 
 
 ### Classes
 
