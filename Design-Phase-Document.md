@@ -41,19 +41,37 @@ Our application will be designed using declarative, compo sable pieces called Co
 * \<App /\>
 
    fuck
+* <Page /\>
+
+   Wrapper that displays content on the user's screen.
 * \<Login /\>
+
+   Handles user login information to determine valid login credentials and give access to profile if valid.
 * \<Navigation /\>
+
+   Accesses components selected by user.
 * \<Profile /\>
+
 * \<Market /\>
+
 * \<SellBook /\>
+
 * \<Search /\>
+
 * \<BookFeed /\>
+
 * \<BookItem /\>
+
 * \<BookPage /\>
+
 * \<ListingFeed /\>
+
 * \<ListingItem /\>
+
 * \<BuyBook /\>
+
 * \<ListingPage /\>
+
 * \<SellerPage /\>
 
 #### Component Structure and Primary Methods
