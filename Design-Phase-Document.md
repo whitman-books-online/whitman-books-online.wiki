@@ -11,9 +11,9 @@
 ### User Stories
 
 #### Seller
-As a **seller**, I want to **list my books** so that **I can sell them to people at Whitman with ease**.
+⋅⋅⋅As a **seller**, I want to **list my books** so that **I can sell them to people at Whitman with ease**.
 #### Buyer
-As a **buyer**, I want to **find books I need** so that **I can buy them easily from  people at Whitman**.
+⋅⋅⋅As a **buyer**, I want to **find books I need** so that **I can buy them easily from  people at Whitman**.
 ### Use Case Diagram
 
 ![UML use case diagram](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/UML_use_case.png)
