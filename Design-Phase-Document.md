@@ -59,22 +59,6 @@
 
 #### List of API Functions
 
-### Map of Requirements to Implementation
-
-#### Map of Requirements to Implementation
-
-#### User Account
-
-#### List a Book for Sale
-
-#### Search for Books 
-
-#### Reserve a Book
-
-### Security Plan
-
-#### Security Plan
-
 ## Documentation
 
 ### Diagrams
@@ -101,7 +85,25 @@
 
 #### For past 4 weeks
 
+### Map of Requirements to Implementation
+
+## Map of Requirements to Implementation
+
+#### User Account
+
+#### List a Book for Sale
+
+#### Search for Books 
+
+#### Reserve a Book
+
+### Security Plan
+
+#### Security Plan
+
 ## Testing
+
+### Methods
 
 ### Unit Testing
 
