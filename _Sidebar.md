@@ -1,3 +1,5 @@
+[[Home]]
+
 # Table of Contents
 
 ## Documents
