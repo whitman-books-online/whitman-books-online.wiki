@@ -14,6 +14,10 @@
 
 #### Buyer
 
+### Use Case Diagram
+
+![UML use case diagram](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/UML_use_case.png)
+
 ### User Interfaces
 
 #### The Login Screen
