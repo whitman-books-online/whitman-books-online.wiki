@@ -1,18 +1,18 @@
-##Objective
+## Objective
 
-##Team
-###Updated Organizational Chart
+## Team
+### Updated Organizational Chart
 
-##Front-End
+## Front-End
 
-##Back-End
+## Back-End
 
-##Documentation
+## Documentation
 
-##Schedule
+## Schedule
 
-##Testing
+## Testing
 
-###Unit Testing
+### Unit Testing
 
-###User Testing
+### User Testing
