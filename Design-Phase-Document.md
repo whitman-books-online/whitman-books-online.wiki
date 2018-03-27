@@ -130,8 +130,6 @@ The API also incorporates two functions for security via the JWT library:
 
 ## Documentation
 
-### Diagrams
-
 ### Documentation Plan
 
 #### Sphinx
