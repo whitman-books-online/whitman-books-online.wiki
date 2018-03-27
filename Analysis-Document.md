@@ -94,7 +94,7 @@ Currently, we estimate roughly six weeks (not including spring break) to push ou
 
 #### Organization Chart
 
-![org_chart](/uploads/28430173754b50c655e20599316b5938/org_chart.png)
+![org_chart](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/org_chart.png)
 
 Note: Since this Org Chart’s Creation *Jeremy Davis* has been appointed Documentation Leader
 
@@ -113,7 +113,7 @@ Meeting Times
 
 Tuesdays from 8:30 AM - 11:20 AM
 
-![meeting_structure](/uploads/b12fba30c7490543eab3aeb9b2d62e97/meeting_structure.png)
+![meeting_structure](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/meeting_structure.png)
 
 ##### Sub-Team Meeting Schedule: 
 
@@ -139,11 +139,11 @@ We are using Git for version control and storing our source code as well as our 
 
 #### UI Drawings
 
-![ui_drawings](/uploads/7113af59d2b8a3d3e7436d7900d087d4/ui_drawings.jpg)
+![ui_drawings](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/ui_drawings.jpg)
 
 #### Back-End Model
 
-![back-end_model](/uploads/fda583a2ee0b0a2cc0689a364915622b/back-end_model.png)
+![back-end_model](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/back-end_model.png)
 
 #### Post-Delivery Maintenance
 
