@@ -73,12 +73,10 @@ Our application will be designed using declarative, compo sable pieces called Co
 * Books - User inputted information, collected while creating a listing.
 
 ### Search Algorithms and Implementation
-Ideally the application will suggest the book titles as the user is inputting them. When the user is typing in the name of the book, it should recommend based on popularity as long as there is a book with an exact matching name starting with what the user has currently typed. As soon as no books are found, fuzzy matching is used to select the book with the highest probable match.  
+
 #### Fuzzy Search for Lookups
-* Damerau-Levenshtein Distance (DLD) - This algorithm quantifies how closely two words are related. By running this on the input and through our database we can find the most probable entry the user meant to type. We will be using an optimized version of the algorithm which seeks to align similar characters rather than test all possibilities. 
-* Metaphone - This is a sql native library which is used to quickly find common misspellings of words. This can be used in tandem with other spell-checking methods.
+
 #### Extending in C
-Subprocess is likely the easiest way to spawn C processes from python. Depending on how DLD works in the SQL scripts it may not be necessary, or less efficient though. 
 
 ### Classes
 
@@ -95,6 +93,8 @@ Subprocess is likely the easiest way to spawn C processes from python. Depending
 ### Documentation Plan
 
 #### Sphinx
+
+We are using the [Sphinx Documentation Tool](http://www.sphinx-doc.org/en/stable/) and an associated [Read The Docs](http://whitman-books-online-documentation.readthedocs.io/) page that will be fleshed out as we build the application itself.
 
 #### Source Code Documentation
 
@@ -146,10 +146,6 @@ The process for reserving a book is as follows.
 5. Book remains listed until seller closes the transaction
 
 ### Security Plan
-
-Security questions within the application will likely be questions about authentication and user storage. While users will be stored in the database, our plan is to *not* store any authentication details, largely to minimize our security risks. This will be made possible by using Google OAuth 2.0 to identify users to the application, allowing us to only store something like an email address with which we can correlate Google users to application users. This will also allow us to limit logins to people with valid Whitman accounts.
-
-Security from an operations perspective (treating the application as a black box) will have two primary components: security for the server from unauthorized users and security between the application and the user. The first will be provided for with standard server security measures: key-based ssh auth, a maximally locked-down firewall, etc. If we get the budget for the required EC2 instances, we could even host the frontend service on an edge server, leaving backend+DB on another instance locked down to the public. As for the security between the server and users, we will use HTTPS for all public connections, only allowing unencrypted HTTP URIs to redirect to their HTTPS counterparts. This should adequately provide security between the user and the application.
 
 ## Testing
 
