@@ -61,10 +61,16 @@ Our application will be designed using declarative, compo sable pieces called Co
 ### Databases
 
 #### Frameworks
+* Flask - 
+* Flask SQLAlchemy - SQLAlchemy is an SQL toolkit for the Python language.
 
 #### Information in the Database
+* Users - All of the users of Whitman Books Online.
+* Books - All of the current book listings on Whitman Books Online.
 
 #### Method of Collection
+* Users - Ideally retrieve user information using their Whitman ID, each user should have a unique ID.
+* Books - User inputted information, collected while creating a listing.
 
 ### Search Algorithms and Implementation
 
