@@ -195,11 +195,27 @@ We are using the [Sphinx Documentation Tool](http://www.sphinx-doc.org/en/stable
 
 ### Master Schedule
 
+As I continued working on the weekly schedules we (I) realized that people were more interested when large project issues were to be finished. I went around checking in with people on what sort of schedule they would like the most out of the Scheduling Manager. They really liked the Whitman College academic calendar. I made essentially the same schedule as the Whitman Academic Calendar and put in our own assignments and due dates. ~Kyler Dunn
+
+INPUT PHOTO
+
+| Date                         | Assigned      | 
+|:----------------------------|:-------------------------:| 
+| Wednesday, March 7th, 2018 | Design Phase Document Due | 
+| Monday, March 26th, 2018 | Implementation Phase Begins | 
+| Tuesday, April 17th, 2018 | MVP Due |
+| Tuesday, April 24th, 2018 | User Testing Begins |
+| Thursday, May 10th, 2018 | Estimated Final Rollout |
+
 ### Weekly Schedules
+
+As the Schedule Manager for this project, I took it upon myself to sort of track what each group was doing over each week. This was to be used not only to aid in keeping people up to date but also for Mr. Banta to know where each team is at. The information tracked on the schedule would be used at overall project meetings so that everyone is aware where people are at during the design phase. ~ Kyler Dunn
 
 #### For past 4 weeks
 
-## Map of Requirements to Implementation
+INPUT PHOTOS
+
+## Map of Requirements for Implementation
 
 ### User Account
 
