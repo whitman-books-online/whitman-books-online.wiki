@@ -1,9 +1,14 @@
 ## Objective
 
 ## Team
+
 ### Updated Organizational Chart
 
+### Individual Roles and Responsibilities
+
 ## Front-End
+
+###
 
 ## Back-End
 
