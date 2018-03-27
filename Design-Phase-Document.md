@@ -102,6 +102,7 @@
 The Front-End will use the Jasmine testing framework to write and run our tests. We will focus our tests on the functions that interact with our Back-End and other services, and will make sure all tests pass before opening pull requests to the master repo.
 
 [Jasmine.js](https://jasmine.github.io/)
+
 An example of the kind of test we would write.
 ```
 describe("A suite is just a function", () => {
