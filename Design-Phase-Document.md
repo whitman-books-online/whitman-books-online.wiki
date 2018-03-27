@@ -23,13 +23,32 @@
 #### Search
 
 ##### Initiating a Search
+
 ##### Display of Search Results
 
 #### Listings
 
 ### Components
 
+Our application will be designed using declarative, compo sable pieces called Components. Putting these components together will form the view for our application. These components will interact with our controller, allowing the user to have meaningful interactions with our Back-End, which will form the model.
+
 #### Component List
+
+* <App />
+* <Login />
+* <Home />
+* <Profile />
+* <Market />
+* <SellBook />
+* <Search />
+* <BookFeed />
+* <BookItem />
+* <BookPage />
+* <ListingFeed />
+* <ListingItem />
+* <BuyBook />
+* <ListingPage />
+* <SellerPage />
 
 #### Component Structure and Primary Methods
 
