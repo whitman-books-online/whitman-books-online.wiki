@@ -1,4 +1,6 @@
 # Table of Contents
+
+## General
 [[Home]]
 
 [[Helpful Links]]
@@ -11,3 +13,5 @@
 [[Ethical Concerns]]
 
 [[Design Phase Document]]
+
+## Meeting Notes
