@@ -218,8 +218,7 @@ As the Schedule Manager for this project, I took it upon myself to sort of track
 ![Week Five Tasks](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/week_five_tasks.PNG)
 
 ##### Week Six:
-![Week Six Tasks](https://github.com/whitman-books-online/whitman-books- 
-online/blob/master/docs/images/week_six_tasks.PNG)
+![Week Six Tasks](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/week_six_tasks.PNG)
 
 ##### Week Seven:
 ![Week Seven Tasks](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/week_seven_tasks.PNG)
