@@ -35,6 +35,7 @@ Our application will be designed using declarative, compo sable pieces called Co
 #### Component List
 
 * \<App /\>
+..* fuck
 * \<Login /\>
 * \<Navigation /\>
 * \<Profile /\>
