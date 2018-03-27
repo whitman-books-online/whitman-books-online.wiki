@@ -1,7 +1,5 @@
-[[Home]]
-
 # Table of Contents
-
+[[Home]]
 ## Documents
 
 [[Requirements Phase Document]]
