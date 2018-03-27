@@ -23,27 +23,60 @@
 #### Search
 
 ##### Initiating a Search
+
 ##### Display of Search Results
 
 #### Listings
 
 ### Components
 
+Our application will be designed using declarative, compo sable pieces called Components. Putting these components together will form the view for our application. These components will interact with our controller, allowing the user to have meaningful interactions with our Back-End, which will form the model.
+
 #### Component List
 
+* \<App /\>
+
+   fuck
+* \<Login /\>
+* \<Navigation /\>
+* \<Profile /\>
+* \<Market /\>
+* \<SellBook /\>
+* \<Search /\>
+* \<BookFeed /\>
+* \<BookItem /\>
+* \<BookPage /\>
+* \<ListingFeed /\>
+* \<ListingItem /\>
+* \<BuyBook /\>
+* \<ListingPage /\>
+* \<SellerPage /\>
+
 #### Component Structure and Primary Methods
+
+![](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/Front-End%20Design.png)
 
 ## Back-End
 
 ### Infrastructure
 
+#### Server
+
+We will be using two CentOS 7 servers with private networking. The app server will run the Node.js runtime, the application, and PM2, which is a process manager, and the web server will run Nginx which will work as a reverse proxy to the application. This server is also how users will access the application.
+
 ### Databases
 
 #### Frameworks
+* Flask - 
+* Flask SQLAlchemy - SQLAlchemy is an SQL toolkit for the Python language.
 
 #### Information in the Database
+* Users - All of the users of Whitman Books Online.
+* Books - All of the current book listings on Whitman Books Online.
 
 #### Method of Collection
+* Users - Ideally retrieve user information using their Whitman ID, each user should have a unique ID.
+* Books - User inputted information, collected while creating a listing.
 
 ### Search Algorithms and Implementation
 
@@ -67,6 +100,8 @@
 
 #### Sphinx
 
+We are using the [Sphinx Documentation Tool](http://www.sphinx-doc.org/en/stable/) and an associated [Read The Docs](http://whitman-books-online-documentation.readthedocs.io/) page that will be fleshed out as we build the application itself.
+
 #### Source Code Documentation
 
 ##### Python
@@ -76,38 +111,6 @@
 ##### HTML/CSS
 
 #### Data Flow
-
-Following a team meeting, the respective team documenter will update the wiki with new tasks and a summary of the meeting itself. The following steps outline the process of adding information to the wiki
-This document is intended to suggest to documentation team members how to update the wiki with new tasks after a meeting.
-
-* Take notes from meeting  
-  * Convert notes to [reStructuredText](http://www.sphinx-doc.org/en/master/rest.html)  
-* Make a new wiki page or add to the one already created in `/docs/source/meeting-notes/`  
-  * Meeting note file names should be named like so `YYYY-MM-DD.rst`, for example, `2018-01-30.rst`  
-* For each task in the meeting notes, create a new GitHub issue  
-  * Assign it to the person most responsible for it  
-  * Add as much detail as possible from the meeting notes and specify any additional people working on that ticket  
-  * Tag the issue with any relevant labels and add it to a milestone (if applicable)  
-* Notify Kyler about anything that would affect the big-picture schedule  
-
-![Meeting Structure](https://raw.githubusercontent.com/whitman-books-online/whitman-books-online/master/docs/images/meeting_structure.png)
-
-Although the file structure has changed since the creation of the wiki flow chart below, the information on this image is still relevant in what each team's documenter should have in mind when writing team meeting notes.
-
-![Wiki Organization](https://raw.githubusercontent.com/whitman-books-online/whitman-books-online/master/docs/images/wiki_flow_chart.png)
-
-Below are the team roles that were decided upon on January 30th.
-
-**Documentation Team Roles**  
-
-Person | Responsibilities  
---- | ---  
-Jeremy | team leader, wiki organizer  
-Paul | front-end documenter  
-Ian | back-end documenter  
-Kirk | documentation documenter (so meta), wiki manager  
-Kyler | schedule and issues manager  
-Tyler | special documents writer  
 
 ## Schedule
 
@@ -125,13 +128,36 @@ Tyler | special documents writer
 
 ### Search for Books 
 
+Searching for a book is a main feature of the Whitman Books Online service. A search bar will be prominently displayed on the home page and at the top of subpages, from which users can enter queries for the following attributes:
+
+* Title
+* Author
+* Class
+* Subject 
+
+The search will query the database and receive back a list of relevant books. The search will include an autocomplete feature to predict search terms as the user enters them. Once the list of results is displayed, users will be able to filter by Popularity, Subject, Date Added, and Price to further narrow down their search.
+
 ### Reserve a Book
+
+The process for reserving a book is as follows.
+
+1. Locate book in database
+
+2. Choose copy you wish to buy
+
+3. Click "Buy" button, triggering launch of mail client to contact seller
+
+4. Arrange to meet with seller outside of app
+
+5. Book remains listed until seller closes the transaction
 
 ### Security Plan
 
-## Testing
+Security questions within the application will likely be questions about authentication and user storage. While users will be stored in the database, our plan is to *not* store any authentication details, largely to minimize our security risks. This will be made possible by using Google OAuth 2.0 to identify users to the application, allowing us to only store something like an email address with which we can correlate Google users to application users. This will also allow us to limit logins to people with valid Whitman accounts.
 
-### Front End
+Security from an operations perspective will try to provide for threats from generic unscrupulous users. Treating the application as a black box, such security will have two primary components: security for the server from unauthorized users and security between the application and the user. The first will be provided for with standard server security measures: key-based ssh auth, a maximally locked-down firewall, etc. If we get the budget for the required EC2 instances, we could even host the frontend service on an edge server, leaving backend+DB on another instance locked down to the public. As for the security between the server and users, we will use HTTPS for all public connections, only allowing unencrypted HTTP URIs to redirect to their HTTPS counterparts. This should adequately provide security between the user and the application.
+
+## Testing
 
 The Front-End will use the Jasmine testing framework to write and run our tests. We will focus our tests on the functions that interact with our Back-End and other services, and will make sure all tests pass before opening pull requests to the master repo.
 
@@ -150,6 +176,8 @@ describe("A suite is just a function", () => {
 });
 ```
 
-### Back End
+### Methods
 
-Backend will use the [`unittest`](https://docs.python.org/3/library/unittest.html) Python module to write unit tests. Just like front end, we will ensure that all back end tests pass before any merges into master. 
+### Unit Testing
+
+### User Testing
