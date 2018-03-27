@@ -92,6 +92,20 @@ We will be using two CentOS 7 servers with private networking. The app server wi
 
 #### List of API Functions
 
+The API is being designed to accommodate all frontend needs, and will update and retrieve data from the database. Currently, the items stored in the database are simple: just an *item* with a price. This will be changed to accomodate *book* objects, with the following corresponding database columns: title, author name, price, Listing ID, ISBN, Whitman class. The book objects will also be *related* to users in our user table:
+
+* GET - returns all items in the database
+* GET(item) - returns all information stored in the database about item.
+* POST(item) - This functions adds item to the database, does nothing if the item already exists in the database.
+* PUT(item, price) - this will be the most commonly used API function. If the item does not exist in the database, the item gets added to the database along with price. If the item exists in the database, the PUT function will update the item in the database with the current price. If the item already exists and has the same price, nothing will change.
+* DELETE(item) - If item exists in the database, item gets removed from the database.
+
+Similar functions will have to be implemented for the users. 
+
+The API also incorporates two functions for security via the JWT library: 
+* REGISTER - takes a username and password, saves it to the user table, and prints an error message if the user already exists or if there is a problem with the username or password.
+* AUTHENTICATE - takes a valid username and password, and generates a security token that is required in order to call GET, POST, DELETE, etc.
+
 ## Documentation
 
 ### Diagrams
