@@ -95,6 +95,18 @@
 
 ### Reserve a Book
 
+The process for reserving a book is as follows.
+
+1. Locate book in database
+
+2. Choose copy you wish to buy
+
+3. Click "Buy" button, triggering launch of mail client to contact seller
+
+4. Arrange to meet with seller outside of app
+
+5. Book remains listed until seller closes the transaction
+
 ### Security Plan
 
 ## Testing
