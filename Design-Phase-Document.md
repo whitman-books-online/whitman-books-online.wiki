@@ -114,10 +114,10 @@ Our application will be designed using declarative, compo sable pieces called Co
 
 Searching for a book is a main feature of the Whitman Books Online service. A search bar will be prominently displayed on the home page and at the top of subpages, from which users can enter queries for the following attributes:
 
-*Title
-*Author
-*Class
-*Subject 
+* Title
+* Author
+* Class
+* Subject 
 
 The search will query the database and receive back a list of relevant books. The search will include an autocomplete feature to predict search terms as the user enters them. Once the list of results is displayed, users will be able to filter by Popularity, Subject, Date Added, and Price to further narrow down their search.
 
