@@ -35,20 +35,20 @@ Our application will be designed using declarative, compo sable pieces called Co
 #### Component List
 
 * \<App /\>
-* <Login />
-* <Home />
-* <Profile />
-* <Market />
-* <SellBook />
-* <Search />
-* <BookFeed />
-* <BookItem />
-* <BookPage />
-* <ListingFeed />
-* <ListingItem />
-* <BuyBook />
-* <ListingPage />
-* <SellerPage />
+* \<Login /\>
+* \<Home /\>
+* \<Profile /\>
+* \<Market /\>
+* \<SellBook /\>
+* \<Search /\>
+* \<BookFeed /\>
+* \<BookItem /\>
+* \<BookPage /\>
+* \<ListingFeed /\>
+* \<ListingItem /\>
+* \<BuyBook /\>
+* \<ListingPage /\>
+* \<SellerPage /\>
 
 #### Component Structure and Primary Methods
 
