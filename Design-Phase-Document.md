@@ -61,8 +61,8 @@ Our application will be designed using declarative, compo sable pieces called Co
 ### Databases
 
 #### Frameworks
-* Flask - A micro-framework in Python. Allows us to write database functions that can be used by a front-end application.
-* Flask SQLAlchemy - An SQL toolkit for the Python language. Provides the functionality for us to execute SQL database functions in Python.
+* Flask - 
+* Flask SQLAlchemy - SQLAlchemy is an SQL toolkit for the Python language.
 
 #### Information in the Database
 * Users - All of the users of Whitman Books Online.
@@ -144,6 +144,10 @@ The process for reserving a book is as follows.
 5. Book remains listed until seller closes the transaction
 
 ### Security Plan
+
+Security questions within the application will likely be questions about authentication and user storage. While users will be stored in the database, our plan is to *not* store any authentication details, largely to minimize our security risks. This will be made possible by using Google OAuth 2.0 to identify users to the application, allowing us to only store something like an email address with which we can correlate Google users to application users. This will also allow us to limit logins to people with valid Whitman accounts.
+
+Security from an operations perspective (treating the application as a black box) will have two primary components: security for the server from unauthorized users and security between the application and the user. The first will be provided for with standard server security measures: key-based ssh auth, a maximally locked-down firewall, etc. If we get the budget for the required EC2 instances, we could even host the frontend service on an edge server, leaving backend+DB on another instance locked down to the public. As for the security between the server and users, we will use HTTPS for all public connections, only allowing unencrypted HTTP URIs to redirect to their HTTPS counterparts. This should adequately provide security between the user and the application.
 
 ## Testing
 
