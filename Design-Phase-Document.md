@@ -13,7 +13,7 @@
 #### Seller
    As a **seller**, I want to **list my books** so that **I can sell them to people at Whitman with ease**.
 #### Buyer
-   As a **buyer**, I want to **find books I need** so that **I can buy them easily from  people at Whitman**.
+   As a **buyer**, I want to **find books I need** so that **I can buy them easily from people at Whitman**.
 ### Use Case Diagram
 
 ![UML use case diagram](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/UML_use_case.png)
@@ -34,7 +34,7 @@
 
 ### Components
 
-Our application will be designed using declarative, compo sable pieces called Components. Putting these components together will form the view for our application. These components will interact with our controller, allowing the user to have meaningful interactions with our Back-End, which will form the model.
+Our application will be designed using declarative, composable pieces called Components. Putting these components together will form the view of our application. These components will interact with our controller, allowing the user to have meaningful interactions with our Back-End, which will form the model.
 
 #### Component List
 
@@ -43,13 +43,13 @@ Our application will be designed using declarative, compo sable pieces called Co
    fuck
 * <Page /\>
 
-   Wrapper that displays content on the user's screen.
+   A wrapper that displays content on the user's screen.
 * \<Login /\>
 
    Handles user login information to determine valid login credentials and give access to profile if valid.
 * \<Navigation /\>
 
-   Accesses components selected by user.
+   Accesses components selected by the user.
 * \<Profile /\>
 
    Displays user's profile information.
@@ -64,7 +64,7 @@ Our application will be designed using declarative, compo sable pieces called Co
    Searches through listed books.
 * \<BookFeed /\>
 
-   List of books displayed by the Market's page
+   List of books displayed on the Market's page
 * \<BookItem /\>
 
    Stores user input of books for sale contained in BookFeed's list of books.
@@ -85,7 +85,7 @@ Our application will be designed using declarative, compo sable pieces called Co
    Page used to display ListingItem information.
 * \<SellerPage /\>
 
-   Page pulled from user profile to be viewed by other users that displays past sales history.
+   Page pulled from a user profile to be viewed by other users that displays past sales history.
 #### Component Structure and Primary Methods
 
 ![](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/Front-End%20Design.png)
@@ -126,13 +126,13 @@ We will be using two CentOS 7 servers with private networking. The app server wi
 
 #### List of API Functions
 
-The API is being designed to accommodate all frontend needs, and will update and retrieve data from the database. Currently, the items stored in the database are simple: just an *item* with a price. This will be changed to accomodate *book* objects, with the following corresponding database columns: title, author name, price, Listing ID, ISBN, Whitman class. The book objects will also be *related* to users in our user table:
+The API is being designed to accommodate all frontend needs and will update and retrieve data from the database. Currently, the items stored in the database are simple: just an *item* with a price. This will be changed to accommodate *book* objects, with the following corresponding database columns: title, author name, price, Listing ID, ISBN, Whitman class. The book objects will also be *related* to users in our user table:
 
 * GET - returns all items in the database
-* GET(item) - returns all information stored in the database about item.
-* POST(item) - This functions adds item to the database, does nothing if the item already exists in the database.
-* PUT(item, price) - this will be the most commonly used API function. If the item does not exist in the database, the item gets added to the database along with price. If the item exists in the database, the PUT function will update the item in the database with the current price. If the item already exists and has the same price, nothing will change.
-* DELETE(item) - If item exists in the database, item gets removed from the database.
+* GET(item) - returns all information stored in the database about the item.
+* POST(item) - This function adds an item to the database, does nothing if the item already exists in the database.
+* PUT(item, price) - this will be the most commonly used API function. If the item does not exist in the database, the item gets added to the database along with the price. If the item exists in the database, the PUT function will update the item in the database with the current price. If the item already exists and has the same price, nothing will change.
+* DELETE(item) - If an item exists in the database, the item gets removed from the database.
 
 Similar functions will have to be implemented for the users. 
 
@@ -161,7 +161,7 @@ We are using the [Sphinx Documentation Tool](http://www.sphinx-doc.org/en/stable
 Following a team meeting, the respective team documenter will update the wiki with new tasks and a summary of the meeting itself. The following steps outline the process of adding information to the wiki
 This document is intended to suggest to documentation team members how to update the wiki with new tasks after a meeting.
 
-* Take notes from meeting  
+* Take notes from the meeting  
   * Convert notes to [reStructuredText](http://www.sphinx-doc.org/en/master/rest.html)  
 * Make a new wiki page or add to the one already created in `/docs/source/meeting-notes/`  
   * Meeting note file names should be named like so `YYYY-MM-DD.rst`, for example, `2018-01-30.rst`  
@@ -196,7 +196,7 @@ Tyler | special documents writer
 
 As I continued working on the weekly schedules we (I) realized that people were more interested when large project issues were to be finished. I went around checking in with people on what sort of schedule they would like the most out of the Scheduling Manager. They really liked the Whitman College academic calendar. I made essentially the same schedule as the Whitman Academic Calendar and put in our own assignments and due dates. ~Kyler Dunn
 
-INPUT PHOTO
+![Master Schedule](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/master_schedule.jpg)
 
 | Date                         | Assigned      | 
 |:----------------------------|:-------------------------:| 
@@ -211,8 +211,18 @@ INPUT PHOTO
 As the Schedule Manager for this project, I took it upon myself to sort of track what each group was doing over each week. This was to be used not only to aid in keeping people up to date but also for Mr. Banta to know where each team is at. The information tracked on the schedule would be used at overall project meetings so that everyone is aware where people are at during the design phase. ~ Kyler Dunn
 
 #### For past 4 weeks
+##### Week Four:
+![Week Four Tasks](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/week_four_tasks.PNG)
 
-INPUT PHOTOS
+##### Week Five:
+![Week Five Tasks](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/week_five_tasks.PNG)
+
+##### Week Six:
+![Week Six Tasks](https://github.com/whitman-books-online/whitman-books- 
+online/blob/master/docs/images/week_six_tasks.PNG)
+
+##### Week Seven:
+![Week Seven Tasks](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/week_seven_tasks.PNG)
 
 ## Map of Requirements for Implementation
 
@@ -235,13 +245,13 @@ The search will query the database and receive back a list of relevant books. Th
 
 The process for reserving a book is as follows.
 
-1. Locate book in database
+1. Locate book in the database
 
 2. Choose copy you wish to buy
 
-3. Click "Buy" button, triggering launch of mail client to contact seller
+3. Click "Buy" button, triggering the launch of mail client to contact seller
 
-4. Arrange to meet with seller outside of app
+4. Arrange to meet with seller outside of the app
 
 5. Book remains listed until seller closes the transaction
 
@@ -255,7 +265,7 @@ Security from an operations perspective will try to provide for threats from gen
 
 +### Front End
 +
-The Front-End will use the Jasmine testing framework to write and run our tests. We will focus our tests on the functions that interact with our Back-End and other services, and will make sure all tests pass before opening pull requests to the master repo.
+The Front-End will use the Jasmine testing framework to write and run our tests. We will focus our tests on the functions that interact with our Back-End and other services and will make sure all tests pass before opening pull requests to the master repo.
 
 [Jasmine.js](https://jasmine.github.io/)
 
@@ -273,7 +283,7 @@ describe("A suite is just a function", () => {
 ```
 +### Back End
 
-+Backend will use the [`unittest`](https://docs.python.org/3/library/unittest.html) Python module to write unit tests. Just like front end, we will ensure that all back end tests pass before any merges into master. 
++Backend will use the [`unittest`](https://docs.python.org/3/library/unittest.html) Python module to write unit tests. Just like the front end, we will ensure that all back-end tests pass before any merges into master. 
 
 ### Methods
 
