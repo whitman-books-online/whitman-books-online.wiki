@@ -61,8 +61,8 @@ Our application will be designed using declarative, compo sable pieces called Co
 ### Databases
 
 #### Frameworks
-* Flask - 
-* Flask SQLAlchemy - SQLAlchemy is an SQL toolkit for the Python language.
+* Flask - A micro-framework in Python. Allows us to write database functions that can be used by a front-end application.
+* Flask SQLAlchemy - An SQL toolkit for the Python language. Provides the functionality for us to execute SQL database functions in Python.
 
 #### Information in the Database
 * Users - All of the users of Whitman Books Online.
