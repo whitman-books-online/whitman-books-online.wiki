@@ -36,7 +36,7 @@ Our application will be designed using declarative, compo sable pieces called Co
 
 * \<App /\>
 * \<Login /\>
-* \<Home /\>
+* \<Navigation /\>
 * \<Profile /\>
 * \<Market /\>
 * \<SellBook /\>
