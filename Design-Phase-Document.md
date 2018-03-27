@@ -85,8 +85,6 @@
 
 #### For past 4 weeks
 
-### Map of Requirements to Implementation
-
 ## Map of Requirements to Implementation
 
 #### User Account
