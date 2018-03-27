@@ -24,6 +24,7 @@
 
 #### The User Profile
 
+### Search
 
 ##### Initiating a Search
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To initiate a search, the user will simply have to type in the name of the book he/she is looking for in the provided search bar, towards the top of the application.
