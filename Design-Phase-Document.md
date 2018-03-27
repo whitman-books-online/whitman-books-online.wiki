@@ -52,28 +52,40 @@ Our application will be designed using declarative, compo sable pieces called Co
    Accesses components selected by user.
 * \<Profile /\>
 
+   Displays user's profile information.
 * \<Market /\>
 
+   Displays list of book listings currently for sale.
 * \<SellBook /\>
 
+   Processes user input of book being listed for sale, posting to Market's page
 * \<Search /\>
 
+   Searches through listed books.
 * \<BookFeed /\>
 
+   List of books displayed by the Market's page
 * \<BookItem /\>
 
+   Stores user input of books for sale contained in BookFeed's list of books.
 * \<BookPage /\>
 
+   Page used to display BookItem information.
 * \<ListingFeed /\>
 
+   List of book listings for a specific book.
 * \<ListingItem /\>
 
+   Individual listing of a book with price and selling information attached.
 * \<BuyBook /\>
 
+   Handles user's purchase of a book, processing payment and removing the book's listing if paid for.
 * \<ListingPage /\>
 
+   Page used to display ListingItem information.
 * \<SellerPage /\>
 
+   Page pulled from user profile to be viewed by other users that displays past sales history.
 #### Component Structure and Primary Methods
 
 ![](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/Front-End%20Design.png)
