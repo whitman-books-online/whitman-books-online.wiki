@@ -27,9 +27,9 @@
 ### Search
 
 ##### Initiating a Search
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To initiate a search, the user will simply have to type in the name of the book he/she is looking for in the provided search bar, towards the top of the application.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To initiate a search, the user will simply have to type in the name of the book they are looking for in the provided search bar, towards the top of the application.
 ##### Display of Search Results
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Once the user has entered in what he/she is searching for, he/she will see a general listing corresponding to the book he/she is looking for. These results do not correspond to individual listings from sellers. Similar to Amazon's marketplace, the user sees the general listing for the product they are looking for.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Once the user has entered in what they are searching for, they will see a general listing corresponding to the book they are looking for. These results do not correspond to individual listings from sellers. Similar to Amazon's marketplace, the user sees the general listing for the product they are looking for.
 #### Listings
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Once the user has selected a general listing, different sellers for that product will be shown.These correspond to individual entries by sellers. The user can proceed from those individual listings to communicate with the seller to organize a purchase. 
 ### Components
