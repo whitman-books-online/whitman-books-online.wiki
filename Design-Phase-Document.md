@@ -40,7 +40,6 @@ Our application will be designed using declarative, composable pieces called Com
 
 * \<App /\>
 
-   fuck
 * <Page /\>
 
    A wrapper that displays content on the user's screen.
