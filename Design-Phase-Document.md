@@ -261,8 +261,8 @@ Security from an operations perspective will try to provide for threats from gen
 
 ## Testing
 
-+### Front End
-+
+### Front End
+
 The Front-End will use the Jasmine testing framework to write and run our tests. We will focus our tests on the functions that interact with our Back-End and other services and will make sure all tests pass before opening pull requests to the master repo.
 
 [Jasmine.js](https://jasmine.github.io/)
@@ -279,12 +279,6 @@ describe("A suite is just a function", () => {
   });
 });
 ```
-+### Back End
+### Back End
 
-+Backend will use the [`unittest`](https://docs.python.org/3/library/unittest.html) Python module to write unit tests. Just like the front end, we will ensure that all back-end tests pass before any merges into master. 
-
-### Methods
-
-### Unit Testing
-
-### User Testing
+Backend will use the [`unittest`](https://docs.python.org/3/library/unittest.html) Python module to write unit tests. Just like the front end, we will ensure that all back-end tests pass before any merges into master. 
