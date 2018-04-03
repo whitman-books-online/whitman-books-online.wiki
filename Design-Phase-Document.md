@@ -226,7 +226,23 @@ As the Schedule Manager for this project, I took it upon myself to sort of track
 
 ### User Account
 
+All users will be required to create an account with Whitman Books Online before they are allowed to buy/sell, create a listing, or view other listings.
+
+All users will require a whitman email to create an account. This is so that users are confident that they are interacting with their peers, and as a safety precaution.
+
 ### List a Book for Sale
+
+Listing a book requires an account, and to be logged in.
+
+The minimum values required to list a book are:
+* ISBN
+  * This ISBN is used with a lookup service to gather data on:
+    * Title
+    * Author
+    * Edition
+    * etc.
+* Price
+* Condition
 
 ### Search for Books 
 
