@@ -141,8 +141,6 @@ Listing class also supports get, put, post, and delete http requests, which inte
 
 The Boo and User classes follow the same framework . . .
 
-#### Diagram
-
 ### API
 
 #### List of API Functions
