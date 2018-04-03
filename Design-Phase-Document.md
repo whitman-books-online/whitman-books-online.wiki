@@ -98,7 +98,6 @@ Our application will be designed using declarative, composable pieces called Com
 * \<SellerPage /\>
 
    Page pulled from a user profile to be viewed by other users that displays past sales history.
-#### Component Structure and Primary Methods
 
 ![](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/Front-End%20Design.png)
 
