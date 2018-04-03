@@ -13,52 +13,6 @@ See our requirements document for more details on each of these items.
 
 ### Updated Organizational Chart
 
-#### Front-End
-
-Andrew Harvey: 
-
-Isaiah Standard: 
-
-Cooper Lazar: 
-
-Jack Stewart:
-
-Jules Choquart:
-
-Max Sheffield:
-
-Nikhil Lonberg:
-
-Riley Worthington: 
-
-#### Back-End
-
-George Ashley: 
-
-Jesse Bulson-Lewis: 
-
-Rajesh Narayan: 
-
-Owen Davis-Bower: 
-
-Pablo Fernandez: 
-
-Sean Miller: 
-
-#### Documentation
-
-Paul Milloy: 
-
-Jeremy Davis: 
-
-Kirk Lang: 
-
-Kyler Dunn: 
-
-Tyler Phillips: 
-
-Ian Hawkings: 
-
 ## Front-End
 
 ### User Stories
