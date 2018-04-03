@@ -17,25 +17,49 @@ See our requirements document for more details on each of these items.
 
 #### Front-End
 
-**Andrew Harvey:** 
+Andrew Harvey: 
 
-**Isaiah Standard:** 
+Isaiah Standard: 
 
-**Cooper Lazar:** 
+Cooper Lazar: 
 
-**Jack Stewart:**
+Jack Stewart:
 
-**Jules Choquart:**
+Jules Choquart:
 
-**Max Sheffield:**
+Max Sheffield:
 
-**Nikhil Lonberg:**
+Nikhil Lonberg:
 
-**Riley Worthington:** 
+Riley Worthington: 
 
 #### Back-End
 
+George Ashley: 
+
+Jesse Bulson-Lewis: 
+
+Rajesh Narayan: 
+
+Owen Davis-Bower: 
+
+Pablo Fernandez: 
+
+Sean Miller: 
+
 #### Documentation
+
+Paul Milloy: 
+
+Jeremy Davis: 
+
+Kirk Lang: 
+
+Kyler Dunn: 
+
+Tyler Phillips: 
+
+Ian Hawkings: 
 
 ## Front-End
 
