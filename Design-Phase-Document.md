@@ -172,7 +172,7 @@ This document is intended to suggest to documentation team members how to update
 
 * Take notes from the meeting  
   * Convert notes to [reStructuredText](http://www.sphinx-doc.org/en/master/rest.html)  
-* Make a new wiki page or add to the one already created in `/docs/source/meeting-notes/`  
+* Make a new wiki page or add to the one already created in `/docs/source/meeting/`  
   * Meeting note file names should be named like so `YYYY-MM-DD.rst`, for example, `2018-01-30.rst`  
 * For each task in the meeting notes, create a new GitHub issue        
   * Assign it to the person most responsible for it  
