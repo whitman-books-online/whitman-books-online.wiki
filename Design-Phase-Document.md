@@ -13,6 +13,8 @@ See our requirements document for more details on each of these items.
 
 ### Updated Organizational Chart
 
+![Org Chart 2.0](https://github.com/whitman-books-online/whitman-books-online/blob/dunnkv-patch-2/docs/images/Org%20Chart%20v2.0.jpg)
+
 ## Front-End
 
 ### User Stories
