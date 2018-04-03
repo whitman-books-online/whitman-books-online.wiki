@@ -31,7 +31,11 @@ See our requirements document for more details on each of these items.
 
 #### The Login Screen
 
+![Whitman Books Online Login Screen](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/wbo_login_interface.png)
+
 #### The User Profile
+
+![Whitman Books Online User Profile](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/wbo_userprofile_interface.png)
 
 ### Search
 
