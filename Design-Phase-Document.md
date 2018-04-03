@@ -23,7 +23,7 @@ See our requirements document for more details on each of these items.
    As a **buyer**, I want to **find books I need** so that **I can buy them easily from people at Whitman**.
 ### Use Case Diagram
 
-![UML use case diagram](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/UML_use_case.png)
+![UML use case diagram](https://github.com/whitman-books-online/whitman-books-online/blob/master/docs/images/uml_use_case.png)
 
 ### User Interfaces
 
