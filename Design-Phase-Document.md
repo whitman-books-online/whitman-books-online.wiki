@@ -13,8 +13,6 @@ See our requirements document for more details on each of these items.
 
 ### Updated Organizational Chart
 
-### Individual Roles and Responsibilities
-
 #### Front-End
 
 Andrew Harvey: 
