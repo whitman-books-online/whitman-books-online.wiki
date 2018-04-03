@@ -127,6 +127,14 @@ We implement numerous fuzzy matching techniques to guess the exact entry from po
 
 ### Classes
 
+ListingModel - includes "helper" functions for the Listing class
+
+Listing - objects have a listing id, price, user id, book id, condition (good, poor, fair), and status (sold/not sold)
+
+Listing class also supports get, put, post, and delete http requests, which interacts with the listing table in the database
+
+The Boo and User classes follow the same framework . . .
+
 #### Diagram
 
 ### API
