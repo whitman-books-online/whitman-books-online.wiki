@@ -201,14 +201,6 @@ The API also incorporates two functions for security via the JWT library:
 
 We are using the [Sphinx Documentation Tool](http://www.sphinx-doc.org/en/stable/) and an associated [Read The Docs](http://whitman-books-online-documentation.readthedocs.io/) page that will be fleshed out as we build the application itself.
 
-#### Source Code Documentation
-
-##### Python
-
-##### JavaScript
-
-##### HTML/CSS
-
 #### Data Flow
 
 Following a team meeting, the respective team documenter will update the wiki with new tasks and a summary of the meeting itself. The following steps outline the process of adding information to the wiki
