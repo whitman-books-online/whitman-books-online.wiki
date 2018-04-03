@@ -1,5 +1,14 @@
 ## Objective
 
+As stated in our requirements document, the objective of this project is to develop a web application to facilitate the sale and/or exchange of textbooks between students at Whitman College.  The minimum viable product (MVP) will contain at least the following four functionalities: 
+
+* Create and log in to a user account.
+* List a book for sale.
+* Search for books.
+* Reserve a book.
+
+See our requirements document for more details on each of these items.
+
 ## Team
 
 ### Updated Organizational Chart
