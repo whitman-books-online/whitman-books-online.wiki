@@ -102,3 +102,10 @@ Running through the app
         * Renders login button on screen
         * Inserted into render() method of app
         * Login function sends alert for logging in when clicked (temporary)
+
+## 2/9
+* Black Pearl or USS Enterprise?
+    * Enterprise: No drinking, sterile environment, but SPACE
+    * Black Pearl: Lots of drinking, swashbuckling (great), grog (GREAT), scurvy...
+* Nikhil cut me from the team
+* Prioritize finishing React tutorial
