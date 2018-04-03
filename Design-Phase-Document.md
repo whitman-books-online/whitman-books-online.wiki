@@ -15,6 +15,28 @@ See our requirements document for more details on each of these items.
 
 ### Individual Roles and Responsibilities
 
+#### Front-End
+
+**Andrew Harvey:** 
+
+**Isaiah Standard:** 
+
+**Cooper Lazar:** 
+
+**Jack Stewart:**
+
+**Jules Choquart:**
+
+**Max Sheffield:**
+
+**Nikhil Lonberg:**
+
+**Riley Worthington:** 
+
+#### Back-End
+
+#### Documentation
+
 ## Front-End
 
 ### User Stories
